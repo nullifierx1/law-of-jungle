@@ -1,1 +1,1 @@
-Это шаблонный quick-start репозиторий 
+# Law of Jungle
